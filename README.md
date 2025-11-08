@@ -1,97 +1,137 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# StyleX - Personal Style Assistant
 
-# Getting Started
+A React Native app for color analysis and personal styling built with TypeScript.
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+## 🎨 Features
 
-## Step 1: Start Metro
+- **Welcome Screen**: Beautiful landing page with call-to-action
+- **Color Analysis Results**: Personalized color palette based on seasonal color analysis
+- **React Navigation**: Smooth navigation between screens
+- **TypeScript**: Full type safety
+- **Modern UI**: Clean design with warm autumn colors matching the provided HTML design
 
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
+## 📱 Screens
 
-To start the Metro dev server, run the following command from the root of your React Native project:
+### 1. Welcome Screen
+- App introduction: "Welcome to StyleX - Your Personal Style Assistant"
+- Call-to-action button to view sample user data
+- Clean, modern design with primary orange accent color
 
-```sh
-# Using npm
-npm start
+### 2. Color Analysis Screen
+- Personal color season result (Autumn Warm / 가을 웜톤)
+- Three key metrics:
+  - Confidence: 95%
+  - Undertone: Warm
+  - Contrast: Medium
+- Color palette grid with 9 best colors
+- Bottom navigation bar (Shop, Discover, Settings)
 
-# OR using Yarn
-yarn start
+## 🚀 Quick Start
+
+### 1. Install Dependencies
+
+```bash
+cd StyleX
+npm install
 ```
 
-## Step 2: Build and run your app
+### 2. Install iOS Pods (macOS only)
 
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
-
-### Android
-
-```sh
-# Using npm
-npm run android
-
-# OR using Yarn
-yarn android
+```bash
+cd ios
+pod install
+cd ..
 ```
 
-### iOS
+### 3. Run the App
 
-For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
-
-The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
-
-```sh
-bundle install
-```
-
-Then, and every time you update your native dependencies, run:
-
-```sh
-bundle exec pod install
-```
-
-For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
-
-```sh
-# Using npm
+**For iOS:**
+```bash
 npm run ios
-
-# OR using Yarn
-yarn ios
 ```
 
-If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
+**For Android:**
+```bash
+npm run android
+```
 
-This is one way to run your app — you can also build it directly from Android Studio or Xcode.
+**Start Metro bundler (if needed):**
+```bash
+npm start
+```
 
-## Step 3: Modify your app
+## 📦 Dependencies
 
-Now that you have successfully run the app, let's make changes!
+- `react`: 19.1.1
+- `react-native`: 0.82.1
+- `@react-navigation/native`: ^6.1.9
+- `@react-navigation/native-stack`: ^6.9.17
+- `react-native-safe-area-context`: ^5.5.2
+- `react-native-screens`: ^3.29.0
+- `typescript`: ^5.8.3
 
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
+## 📁 Project Structure
 
-When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
+```
+StyleX/
+├── src/
+│   └── screens/
+│       ├── WelcomeScreen.tsx
+│       └── ColorAnalysisScreen.tsx
+├── ios/                    # iOS native code
+├── android/                # Android native code
+├── App.tsx                 # Main app with navigation
+├── index.js                # Entry point
+├── package.json            # Dependencies
+└── tsconfig.json           # TypeScript config
+```
 
-- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
-- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
+## 🎨 Design System
 
-## Congratulations! :tada:
+- **Primary Color**: #ee6c2b (Orange)
+- **Background Light**: #f8f6f6
+- **Background Dark**: #221610
+- **Font**: System default (San Francisco on iOS, Roboto on Android)
 
-You've successfully run and modified your React Native App. :partying_face:
+## 🔧 Development
 
-### Now what?
+### Run Linter
+```bash
+npm run lint
+```
 
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
+### Run Tests
+```bash
+npm test
+```
 
-# Troubleshooting
+### Debug on Device
 
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
+**iOS:**
+```bash
+npm run ios -- --device
+```
 
-# Learn More
+**Android:**
+```bash
+npm run android -- --deviceId=DEVICE_ID
+```
 
-To learn more about React Native, take a look at the following resources:
+## 📝 Notes
 
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+- The app uses React Navigation for screen transitions
+- All screens are built with TypeScript for type safety
+- The design closely matches the provided HTML template
+- Data files are located in `../data/` directory
+
+## 🚧 Next Steps
+
+- Integrate with actual color analysis API
+- Add user profile functionality
+- Connect to outfit.json and zara_data_extended.json
+- Implement shopping feature
+- Add settings screen
+
+## 📄 License
+
+Private project
